@@ -1,0 +1,10 @@
+{
+  "table_length_m": 2.2352,
+  "table_width_m": 1.1176,
+  "use_gpu": true,
+  "show_depth": false,
+  "min_ball_radius_px": 8,
+  "max_ball_radius_px": 80,
+  "calibration_path": "calibration.json",
+  "camera_fps": 60
+}
